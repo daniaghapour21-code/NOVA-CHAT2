@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090817">
+    <meta name="description" content="NOVA-CHAT — Beyond Connection. A private space for real conversations.">
+
+    <title>NOVA-CHAT — Beyond Connection</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Aurora Background -->
+    <div class="aurora-background">
+        <div class="aurora aurora-one"></div>
+        <div class="aurora aurora-two"></div>
+        <div class="aurora aurora-three"></div>
+        <div class="background-noise"></div>
+    </div>
+
+    <div class="app-shell">
+
+        <!-- ================= AUTH PAGE ================= -->
+
+        <main id="authPage" class="auth-page">
+
+            <section class="auth-brand">
+
+                <div class="brand-logo">
+                    <div class="logo-symbol">
+                        <span class="logo-orbit orbit-one"></span>
+                        <span class="logo-orbit orbit-two"></span>
+                        <span class="logo-core"></span>
+                    </div>
+
+                    <span class="brand-name">NOVA<span>-</span>CHAT</span>
+                </div>
+
+                <div class="brand-content">
+                    <span class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        YOUR PRIVATE SPACE
+                    </span>
+
+                    <h1>
+                        Beyond<br>
+                        <span>Connection.</span>
+                    </h1>
+
+                    <p>
+                        A quieter space. A closer connection.
+                        Your conversations deserve their own universe.
+                    </p>
+                </div>
+
+                <div class="brand-visual">
+                    <div class="visual-orbit orbit-large"></div>
+                    <div class="visual-orbit orbit-medium"></div>
+                    <div class="visual-orbit orbit-small"></div>
+                    <div class="visual-center"></div>
+                </div>
+
+                <div class="brand-footer">
+                    <span>PRIVATE BY DESIGN</span>
+                    <span>© 2026 NOVA-CHAT</span>
+                </div>
+
+            </section>
+
+            <section class="auth-section">
+
+                <div class="auth-card glass-panel">
+
+                    <div class="mobile-brand">
+                        <div class="brand-logo">
+                            <div class="logo-symbol">
+                                <span class="logo-orbit orbit-one"></span>
+                                <span class="logo-orbit orbit-two"></span>
+                                <span class="logo-core"></span>
+                            </div>
+
+                            <span class="brand-name">NOVA<span>-</span>CHAT</span>
+                        </div>
+                    </div>
+
+                    <div class="auth-heading">
+                        <span class="section-label">WELCOME TO NOVA</span>
+
+                        <h2 id="formTitle">Create your space.</h2>
+
+                        <p id="formDescription">
+                            Join NOVA and start your private journey.
+                        </p>
+                    </div>
+
+                    <form id="authForm" class="auth-form">
+
+                        <div id="nameGroup" class="form-group">
+                            <label for="username">Your name</label>
+
+                            <div class="input-wrap">
+                                <span class="input-icon">✦</span>
+
+                                <input
+                                    type="text"
+                                    id="username"
+                                    placeholder="Enter your name"
+                                    maxlength="30"
+                                    autocomplete="nickname"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email address</label>
+
+                            <div class="input-wrap">
+                                <span class="input-icon">✉</span>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    placeholder="you@example.com"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+
+                            <div class="input-wrap">
+                                <span class="input-icon">⌑</span>
+
+                                <input
+                                    type="password"
+                                    id="password"
+                                    placeholder="Enter your password"
+                                    autocomplete="current-password"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div id="message" class="message-box" role="alert"></div>
+
+                        <button id="submitBtn" type="submit" class="primary-button">
+                            <span class="button-text">Create Account</span>
+                            <span class="button-arrow">↗</span>
+                        </button>
+
+                    </form>
+
+                    <div class="auth-switch">
+                        <span id="switchText">Already have an account?</span>
+
+                        <button id="switchBtn" type="button">
+                            Sign in
+                        </button>
+                    </div>
+
+                    <div class="auth-security">
+                        <span class="security-icon">✧</span>
+                        Your private space starts here.
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- ================= DASHBOARD PAGE ================= -->
+
+        <main id="dashboardPage" class="dashboard-page" hidden>
+
+            <header class="app-header glass-panel">
+
+                <a href="#" class="header-brand" aria-label="NOVA-CHAT">
+                    <div class="mini-logo">
+                        <span></span>
+                    </div>
+
+                    <span>NOVA<span>-</span>CHAT</span>
+                </a>
+
+                <div class="header-right">
+
+                    <div class="connection-indicator">
+                        <span class="connection-dot"></span>
+                        <span>Private space</span>
+                    </div>
+
+                    <button id="logoutBtn" class="icon-button" type="button" aria-label="Log out">
+                        ↗
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <section class="dashboard-content">
+
+                <div class="dashboard-welcome">
+                    <span class="section-label">YOUR UNIVERSE</span>
+
+                    <h1>
+                        Welcome back<span class="accent-dot">.</span>
+                    </h1>
+
+                    <p>
+                        Your space is ready. Make a connection.
+                    </p>
+                </div>
+
+
+                <div class="dashboard-grid">
+
+                    <!-- Create Room -->
+                    <section class="action-card create-card glass-panel">
+
+                        <div class="card-top">
+                            <div class="card-icon purple-icon">✦</div>
+                            <span class="card-tag">NEW SPACE</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h2>Create a room</h2>
+
+                            <p>
+                                Start a private room and invite people
+                                with your personal access code.
+                            </p>
+                        </div>
+
+                        <button id="createRoomBtn" class="primary-button" type="button">
+                            <span>Create room</span>
+                            <span class="button-arrow">↗</span>
+                        </button>
+
+                    </section>
+
+
+                    <!-- Join Room -->
+                    <section class="action-card join-card glass-panel">
+
+                        <div class="card-top">
+                            <div class="card-icon blue-icon">⌘</div>
+                            <span class="card-tag">JOIN SPACE</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h2>Enter a room</h2>
+
+                            <p>
+                                Already have an invitation?
+                                Enter your access code below.
+                            </p>
+                        </div>
+
+                        <form id="joinRoomForm" class="join-form">
+
+                            <div class="input-wrap">
+                                <span class="input-icon">#</span>
+
+                                <input
+                                    type="text"
+                                    id="inviteCode"
+                                    placeholder="Enter invitation code"
+                                    maxlength="10"
+                                    autocomplete="off"
+                                >
+                            </div>
+
+                            <button class="primary-button blue-button" type="submit">
+                                <span>Join room</span>
+                                <span class="button-arrow">↗</span>
+                            </button>
+
+                        </form>
+
+                    </section>
+
+                </div>
+
+
+                <div id="dashboardMessage" class="message-box dashboard-message" role="status"></div>
+
+
+                <div class="dashboard-bottom">
+                    <div class="bottom-line"></div>
+                    <span>CONNECTION WITHOUT DISTANCE</span>
+                    <div class="bottom-line"></div>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- ================= CHAT PAGE ================= -->
+
+        <main id="chatPage" class="chat-page" hidden>
+
+            <header class="chat-header glass-panel">
+
+                <div class="chat-header-left">
+
+                    <button id="leaveRoomBtn" class="icon-button back-button" type="button" aria-label="Leave room">
+                        ←
+                    </button>
+
+                    <div class="room-avatar">
+                        <span>✦</span>
+                    </div>
+
+                    <div class="room-heading">
+                        <h2 id="roomTitle">Private Room</h2>
+
+                        <div class="room-status-line">
+                            <span class="status-dot"></span>
+                            <span id="roomStatus">Connecting...</span>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="chat-header-right">
+
+                    <button id="copyInviteBtn" class="secondary-button" type="button">
+                        <span>⌁</span>
+                        <span>Invite</span>
+                    </button>
+
+                    <button id="closeRoomBtn" class="icon-button close-room-button" type="button" hidden aria-label="Close room">
+                        ×
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <section class="chat-layout">
+
+                <section class="conversation-panel glass-panel">
+
+                    <div class="conversation-top">
+                        <div>
+                            <span class="section-label">PRIVATE CONVERSATION</span>
+                            <h3>Your messages</h3>
+                        </div>
+
+                        <span class="conversation-decoration">✧</span>
+                    </div>
+
+
+                    <div id="messagesContainer" class="messages-container">
+
+                        <div id="emptyChat" class="empty-chat">
+
+                            <div class="empty-chat-icon">
+                                <span>✦</span>
+                            </div>
+
+                            <h3>A new connection begins.</h3>
+
+                            <p>
+                                Send your first message and let the conversation flow.
+                            </p>
+
+                        </div>
+
+                        <div id="messagesList" class="messages-list"></div>
+
+                    </div>
+
+
+                    <form id="messageForm" class="message-form">
+
+                        <div class="message-input-wrap">
+
+                            <input
+                                type="text"
+                                id="messageInput"
+                                placeholder="Write something..."
+                                maxlength="2000"
+                                autocomplete="off"
+                            >
+
+                            <span class="input-decoration">✧</span>
+
+                        </div>
+
+                        <button id="sendMessageBtn" type="submit" class="send-button" aria-label="Send message">
+                            <span>↗</span>
+                        </button>
+
+                    </form>
+
+                    <div id="chatMessage" class="message-box chat-message" role="status"></div>
+
+                </section>
+
+
+                <!-- Room Information -->
+                <aside class="room-sidebar glass-panel">
+
+                    <div class="sidebar-heading">
+                        <span class="section-label">ROOM DETAILS</span>
+                        <h3>Inside your space</h3>
+                    </div>
+
+                    <div class="room-info-card">
+                        <div class="info-icon">✦</div>
+
+                        <div>
+                            <span>Room capacity</span>
+                            <strong>5 members</strong>
+                        </div>
+                    </div>
+
+                    <div class="members-section">
+
+                        <div class="members-heading">
+                            <h4>Members</h4>
+                            <span class="members-count" id="membersCount">0 / 5</span>
+                        </div>
+
+                        <div id="membersList" class="members-list">
+
+                            <div class="members-loading">
+                                <span class="loading-spinner"></span>
+                                <span>Loading members...</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="sidebar-footer">
+                        <span class="security-icon">✧</span>
+                        A private space, just for you.
+                    </div>
+
+                </aside>
+
+            </section>
+
+        </main>
+
+
+        <!-- ================= GLOBAL STATUS ================= -->
+
+        <div id="globalConnectionStatus" class="global-connection-status" hidden>
+            <span class="connection-dot"></span>
+            <span id="globalConnectionText">Reconnecting...</span>
+        </div>
+
+    </div>
+
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
